@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-espresso-950 text-cream-100 font-sans antialiased;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  ::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-espresso-900;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-espresso-600 rounded-full;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-espresso-900 border border-espresso-800 rounded-xl p-5;
+  }
+
+  .card-hover {
+    @apply card transition-all duration-200 hover:border-espresso-700 hover:bg-espresso-800;
+  }
+
+  .btn-primary {
+    @apply bg-caramel-500 hover:bg-caramel-400 text-espresso-950 font-semibold px-4 py-2 rounded-lg text-sm transition-all duration-150 active:scale-95;
+  }
+
+  .btn-ghost {
+    @apply text-espresso-300 hover:text-cream-100 hover:bg-espresso-800 px-3 py-2 rounded-lg text-sm transition-all duration-150;
+  }
+
+  .badge-critical {
+    @apply bg-red-900/50 text-red-300 border border-red-800 text-xs px-2 py-0.5 rounded-full font-medium;
+  }
+
+  .badge-warning {
+    @apply bg-caramel-900/50 text-caramel-300 border border-caramel-800 text-xs px-2 py-0.5 rounded-full font-medium;
+  }
+
+  .badge-info {
+    @apply bg-espresso-800 text-espresso-300 border border-espresso-700 text-xs px-2 py-0.5 rounded-full font-medium;
+  }
+
+  .badge-success {
+    @apply bg-emerald-900/50 text-emerald-300 border border-emerald-800 text-xs px-2 py-0.5 rounded-full font-medium;
+  }
+
+  .input-field {
+    @apply bg-espresso-800 border border-espresso-700 rounded-lg px-3 py-2 text-sm text-cream-100 placeholder-espresso-500 focus:outline-none focus:border-caramel-500 focus:ring-1 focus:ring-caramel-500/30 transition-colors w-full;
+  }
+
+  .section-title {
+    @apply text-xs font-semibold uppercase tracking-widest text-espresso-400 mb-4;
+  }
+}
